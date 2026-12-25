@@ -1,0 +1,4 @@
+5.9.0
+- Neuer Reiter "✦ KI-Assistent" (Gemini, ChatGPT / OpenAI & lokale Ollama-KI): liest live deine echten PC-/Laptop-Daten (CPU, GPU, RAM, Top-Prozesse, Temperaturen, Treiber, Akku) aus, findet Probleme & bietet sichere 1-Klick-Reparatur-Aktionen direkt in TrueClose
+- Kostenloser 1-Klick Web-Modus (ohne API-Key): kopiert Live-PC-Daten + deine Frage sofort in die Zwischenablage & oeffnet Gemini Web / ChatGPT (einfach Strg+V druecken)
+- Voller Laptop-Support: automatische Akku-/Netzteil-Erkennung, Laptop-Akku-Schutz (wechselt bei Akku auf Ausbalanciert & pausiert 0,5 ms Timer; am Netzteil volle Leistung), Hybrid-GPU-Erkennung (Optimus/SmartShift) & kompaktere Mindestgroesse fuer kleine Laptop-Displays
