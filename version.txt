@@ -1,5 +1,0 @@
-5.2.0
-- Treiber & BIOS-Check komplett gefixt: korrekte Datumsanzeige (kein "26.20.1213" oder falsches "Online pruefen" mehr), direkte funktionierende Gigabyte/MSI/ASUS-Support-Links ohne Wartungsseite & 1-Klick "↓ Oeffnen"-Knopf plus Doppelklick in jeder Zeile
-- Alle Optimierungs-Schalter (Edge/Chrome Boost aus, Widgets, GameDVR, Maus, Taskleiste) werden jetzt fest in settings.ini gespeichert und bleiben nach Neustarts erhalten
-- CPU- & GPU-Stresstest oeffnen jetzt ein klares Auswertungs-Fenster ("100% volle Leistung" vs. Throttling/Auslastungs-Check) direkt in TrueClose + automatische 30s-FPS-Auswertung im GPU-Test
-- Inklusive aller v5.1-Fixes (Steam/Delta Force Game-Safe, scharfes HD-Logo, minimaler CPU/RAM-Verbrauch)
