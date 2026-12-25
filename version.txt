@@ -1,6 +1,0 @@
-6.2.1
-- Handy-Server Port-57890-Fehler endgueltig behoben: Live-PIN-Umschaltung ohne Socket-Neustart, ReuseAddress + Auto-Retry + Port-Fallback (57890-57895), sauberes Schliessen beim Update & dauerhafte WLAN-Freigabe (Privat + Oeffentlich)
-- Auto-Verbinden nach PC-Start & dauerhafte Speicherung: Handy-Auto-Start, Autostart, WLAN-Freigabe-Status & alle Clip-Einstellungen werden fest gespeichert — Handy-Link einfach nur noch antippen!
-- Spracheingabe (🎤 Reinreden) direkt auf der Handy-Webseite + gespeicherte 1-Klick-Favoriten (inkl. Auto-Senden nach Tastatur-Mikrofon)
-- OBS-fluessige 60-FPS-Aufnahme fuer AMD RX 9070 XT & NVIDIA: 100% GPU Zero-Copy (d3d11va -> hwmap=amf -> vpp_amf -> AMF CQP) ohne PCIe-/CPU-Kopie und ohne Bitraten-Ruckler
-- KI-Bild & Sprechen intuitiv: Strg+V fuegt Screenshots direkt ein, "👁 Bild" zeigt Live-Mini-Vorschau, und Strg+Alt+K im Spiel knipst + hoert direkt zu
