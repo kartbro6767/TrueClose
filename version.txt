@@ -1,4 +1,0 @@
-6.1.0
-- KI-Dateiverwaltung (sicher ueber Papierkorb): z. B. "Loesche den Ordner Server auf meinem Desktop" — KI sieht Desktop-Ordner/Dateien, fragt zur Sicherheit nach & verschiebt sie wiederherstellbar in den Papierkorb
-- KI-Browser-Steuerung: z. B. "Oeffne Brave und oeffne darin YouTube" oder "Suche in Brave auf YouTube nach ..." — oeffnet exakt den gewuenschten Browser samt Webseite (auch komplett offline!)
-- Neu: Handy-Fernsteuerung im WLAN (PIN-geschuetzt, 0% Last wenn aus) — steuere deinen PC direkt vom Smartphone-Browser aus (Spiele starten, Apps/YouTube oeffnen, Ordner loeschen, Gaming-Turbo & Live-Werte)
