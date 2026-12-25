@@ -1,5 +1,0 @@
-6.1.1
-- Update-Fix (error CS0165 behoben): Tippfehler in WasapiLoopbackPipe.Start() korrigiert — Update von v6.0.2 laeuft jetzt 100% sauber durch (inkl. aller v6.0.3 & v6.1.0 Features!)
-- Responsive Fenster & kein Duplizieren mehr beim Verkleinern: Spiele-Zentrale, Laufende Apps, Clips, Treiber & KI-Assistent passen alle Karten, Listen & Knoepfe jetzt fluessig an (ab 720px Breite, adaptive Sidebar & sauberes Neuzeichnen)
-- GameBoost-Fix aus Diagnose: Media Player & Installer (RobloxStudioInstaller) werden nicht mehr faelschlich als Spiel geboostet
-- Erweiterte TC-DEV Entwickler-Diagnose: Windows-Build, DPI/Monitore, Fenstergroesse, FFmpeg-Version, aktive Settings (ohne Keys/PIN), Live-Top-Prozesse, Update-Compiler-Fehler & 1000-Zeilen-Ringpuffer ohne Update-Spam
