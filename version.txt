@@ -1,0 +1,5 @@
+6.2.5
+- Aufnahme-Fix fuer FFmpeg 9.1 (AMD RX 9070 XT & NVIDIA): Inkompatible Input-Option entfernt — echtes AMD ReLive Zero-Copy (vsrc_amf -> vpp_amf bt709 -> CQP) startet jetzt sofort fluessig mit 60 FPS
+- Schaerferer Handy-Stream ohne Schwarzwerden: Neues Double-Buffer-Canvas mit HTTP Keep-Alive (kein schwarzer Bildschirm mehr!) + 3 Qualitaetsstufen (✨ Scharf 1280p / HD Ultra 1600p / ⚡ Turbo)
+- Viel bessere Maus auf dem Handy: Echter Windows-Mauszeiger wird live ins Bild gezeichnet + neuer 🖱 Touchpad-Modus (wie ein Laptop-Trackpad!)
+- Live PC-Audio aufs Handy (🔊 Ton-Knopf): Streamt den PC-Sound auf Wunsch live per WASAPI + MP3 direkt ans Handy (0% Last wenn aus)
