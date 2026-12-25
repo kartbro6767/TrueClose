@@ -1,5 +1,0 @@
-6.2.0
-- Fluessige 60-FPS-Aufnahme (Zero-Lag-Pipeline): DXGI ddagrab mit dup_frames=1 (konstanter 60-FPS-Takt ohne Einfrieren!), -filter_threads 6 + natives nv12, 30-ms-DirectShow-Mikrofonpuffer (fixt 500-ms-Stottern!), High-Prioritaet & Sperre gegen doppelte Parallel-Aufnahmen
-- Handy-Fernsteuerung v2: optionaler PIN-Schutz (standardmaessig AUS = sofort verbinden ohne PIN!) + neuer Live-Bildschirm mit direkter Touch-Bedienung (Klick, Doppelklick, Rechtsklick, Scrollen & Text tippen)
-- KI-Assistent mit Bildschirm-Erkennung (👁 Bild & Spiel-Hotkey Strg+Alt+K): knipst PC- oder Spielbildschirm im Hintergrund und schickt ihn samt Frage/Sprache an Gemini / OpenAI / Ollama Vision
-- Windows-11-Feinschliff & Diagnose-Fixes: AccountsControlHost aus GameBoost ausgeschlossen, strenges Resource-Disposal (0 Handle-Lecks) & minimaler Leerlauf-RAM
