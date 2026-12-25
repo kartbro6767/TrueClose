@@ -1,6 +1,0 @@
-6.0.0
-- Aufnahme & Replay-Puffer komplett gefixt (alle PCs / FFmpeg 6-8): fehlerhafte Input-Option entfernt -> AMD AMF, NVIDIA NVENC, Intel QSV & Replay-Puffer starten jetzt sofort stabil
-- KI-Assistent v2 mit automatischer Live-Modell-Erkennung: waehlt beim Einfuegen des Keys automatisch das neueste & beste Modell (Gemini, OpenAI, Ollama) + automatischer Fallback bei 404/429 (nie wieder veraltet!)
-- Spracheingabe (🎤 Sprechen): direkt ins Mikrofon sprechen (Gemini Audio-API oder Windows-Diktat Win+H, 0 Zusatz-DLLs)
-- KI-PC-Steuerung mit Sicherheits-Bestaetigung: Apps per Winget installieren & deinstallieren, Windows Update starten, alle PC-Apps aktualisieren & Einstellungen oeffnen
-- Schlanker & sparsamer: eingebettetes Logo um ~83% verkleinert + ungenutzten Updater-Code entfernt
