@@ -1,6 +1,0 @@
-6.2.2
-- Hotfix fuer Update-Fehler CS0111: versehentlich doppelt eingefuegte KI-Methoden entfernt — Update von v6.2.0 laeuft jetzt 100% sauber durch
-- Handy-Server Port-57890-Fix: Live-PIN-Umschaltung ohne Socket-Neustart, ReuseAddress + Auto-Retry + Port-Fallback (57890-57895), dauerhafte WLAN-Freigabe & automatische Speicherung aller Einstellungen
-- Spracheingabe (🎤 Reinreden) direkt auf der Handy-Webseite + gespeicherte 1-Klick-Favoriten
-- OBS-fluessige 60-FPS-Aufnahme fuer AMD RX 9070 XT & NVIDIA: 100% GPU Zero-Copy (d3d11va -> hwmap=amf -> vpp_amf -> AMF CQP) ohne Bitraten-Ruckler
-- KI-Bild & Sprechen: Strg+V fuegt Screenshots direkt ein, "👁 Bild" zeigt Live-Vorschau, und Strg+Alt+K im Spiel knipst + hoert direkt zu
