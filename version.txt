@@ -1,5 +1,0 @@
-6.2.3
-- Tailscale 100% geschuetzt: TrueClose schliesst Tailscale (tailscale-ipn / tailscaled) nie mehr — auch nicht nach [X]-Schliessen des Fensters!
-- OBS-fluessige 60-FPS-Aufnahme (AMD RX 9070 XT & NVIDIA): vpp_amf-Bug behoben (color_profile=bt709), echtes AMD vsrc_amf Zero-Copy mit extra_hw_frames=16, -thread_queue_size 1024 vor jedem Input & exakter 20-ms-WASAPI-Takt
-- Handy-Live-Bildschirm v3: echter ⛶ Vollbild-Modus, dauerhafter MJPEG-Stream (⚡ Fluessig / HD), pixelgenaue Touch-Bedienung inkl. Ziehen/Drag, Scrollen & schwebender Tastatur
-- Echtes 🎤 Reinreden auf der Handy-Webseite: direkte Sprachaufnahme an Gemini (POST /api/voice) ueber nativen Handy-Rekorder auf HTTP & 1-Klick direkt im Browser ueber neuen 🔒 HTTPS-Knopf (Tailscale HTTPS)
