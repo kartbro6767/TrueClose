@@ -1,0 +1,4 @@
+6.2.9
+- 1:1 echte Desktop-Farben bei 60 FPS (Windows 11 HDR/ACM-Fix): Nutzt jetzt standardmaessig Windows Graphics Capture (WGC / gfxcapture — exakt wie OBS Studio!) statt rohem DXGI ddagrab, damit dunkle Fenster nicht mehr zu Schwarz absaufen und keine Neon-Farben mehr entstehen
+- Neuer Aufnahme-Modus-Schalter unter Clips & Aufnahme: 1-Klick-Auswahl zwischen Auto (WGC GPU — wie OBS), GDI (100% Original-Desktop-Farben wie in der ersten Version) und DXGI (nur reines SDR)
+- Treiber-Check poliert: Ignoriert virtuelle Tunnel-Adapter (Tailscale Tunnel / WireGuard / Wintun), sodass der echte Mainboard-LAN-Treiber angezeigt wird
