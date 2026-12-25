@@ -1,4 +1,0 @@
-6.0.2
-- Fluessige 60-FPS-GPU-Aufnahme (wie OBS / AMD Adrenalin): ersetzt das langsame gdigrab durch echte Direct3D-11-GPU-Aufnahme (AMD vsrc_amf Zero-Copy, NVIDIA ddagrab Zero-Copy & schnelles DXGI-ddagrab + -fps_mode cfr)
-- Absturz beim Beenden der Aufnahme komplett behoben: thread-sicheres Schliessen der Audio-Pipe ohne Cross-Thread-Dispose, ffmpeg im Prozess-Schutz & globales Crash-Sicherheitsnetz
-- KI-Assistent Sprachmodell & Timeout-Fix: "Auto" waehlt jetzt automatisch schnelle, leichte Gemini Flash / Flash-Lite Modelle (kein langsames gemini-4-hydrogen mehr) + automatischer Fallback bei Timeout
