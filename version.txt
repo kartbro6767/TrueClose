@@ -1,3 +1,0 @@
-5.6.1
-- Patch fuer den Treiber-Reiter: "↓ Direkt" oeffnet jetzt wieder direkt die offizielle Mainboard-/Treiber-Supportseite (z. B. Gigabyte inkl. Rev-Erkennung, MSI, ASUS, ASRock, AMD, NVIDIA) statt umzuleiten
-- "🔍 Suche" nutzt jetzt praezise Hersteller-Suche (site:gigabyte.com, site:de.msi.com, site:asus.com, site:amd.com + echtes Chipsatzmodell), sodass immer direkt der erste Treffer die richtige Seite ist
