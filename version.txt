@@ -1,6 +1,0 @@
-6.2.4
-- Hotfix fuer Update-Compile-Fehler CS1023 (fehlende Klammern im Audio-Block behoben) — Update von v6.2.2 laeuft sauber durch
-- Tailscale geschuetzt: TrueClose schliesst Tailscale (tailscale-ipn / tailscaled) nicht mehr — auch nicht nach [X]-Schliessen des Fensters
-- OBS-fluessige 60-FPS-Aufnahme (AMD RX 9070 XT & NVIDIA): vpp_amf (color_profile=bt709), AMD vsrc_amf Zero-Copy mit extra_hw_frames=16, -thread_queue_size 1024 & 20-ms-WASAPI-Takt
-- Handy-Live-Bildschirm v3: echter ⛶ Vollbild-Modus, dauerhafter MJPEG-Stream (⚡ Fluessig / HD), Touch-Bedienung inkl. Ziehen/Drag & schwebender Tastatur
-- Echtes 🎤 Reinreden auf der Handy-Webseite (POST /api/voice an Gemini) + neuer 🔒 HTTPS-Knopf fuer 1-Klick-Browser-Mikrofon ueber Tailscale
