@@ -1,3 +1,0 @@
-5.9.4
-- Hotfix fuer CS0103 (Zeile 9513 & 9603): fehlende Variable audQual bei Replay-Puffer & Normalaufnahme behoben — Update laeuft jetzt sauber durch
-- Inklusive aller v5.7-v5.9.3 Features (KI-Assistent mit Test-Knopf, Dev-Code TC-DEV, Laptop-Akku-Schutz, AMD AMF / NVIDIA NVENC AV1 & HEVC mit nv12-Fix, Dolby Atmos/FLAC Audio & Auto-Game-Boost)
