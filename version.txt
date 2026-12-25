@@ -1,5 +1,0 @@
-5.5.0
-- Neuer Reiter "Lite-Apps": Starte Spotify, Discord, YouTube Music, Twitch, WhatsApp & eigene Websites extrem sparsam als isolierte App-Fenster (0% GPU-Option, BelowNormal-Prio, 0 Hintergrundprozesse + globale Medien-Steuerung)
-- Clips & Aufnahme Audio-Fix: Eingebauter Windows WASAPI-Loopback nimmt Spiel- & Desktop-Sound jetzt sofort ohne Stereomix auf + waehlbarer GPU-Encoder (AMD AMF / NVIDIA NVENC / Intel QSV) & Puffer bis 60 Minuten
-- Treiber-Reiter: Jetzt 2 Knoepfe pro Zeile ("↓ Direkt" + "🔍 Suche") + korrigierte Resizable BAR / SAM Erkennung & Info-Knopf [?]
-- Spiele-Zentrale: Pro-Spiel CPU-Prioritaet "Hoch" garantiert wirksam + Live-Anzeige der echten Windows-Prioritaet beim Zocken
