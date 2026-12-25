@@ -1,6 +1,0 @@
-6.2.8
-- OBS-Klasse 60-FPS-Aufnahme & 1:1 echte Farben (AMD RX 9070 XT & NVIDIA): Sample-genauer WASAPI-Audio-Takt (0 ms Drift, keine 100-ms-Ruckler mehr), native 1440p-Schaerfe, exakte Full-sRGB->BT.709-Farbumwandlung mit setparams & 2s-Keyframe-Intervall
-- Alle Diagnose-Bugs behoben: Live GPU-Temperatur fuer RX 9070 XT & alle Windows-11-GPUs (natives D3DKMT + ADL2 PMLog), kein codex-GameBoost-Fehlalarm mehr, Train Sim World 7 .exe wird sauber gefunden
-- Fehlertoleranter KI-Assistent: Fuzzy-Erkennung + Kuerzel (CS, ETS, Valo, AC Evo, TSW, Beam, MC, YT, DC...) fuer Tipp- & Sprachfehler
-- Universal-Handy-Link fuer alle Nutzer: Erkennt automatisch die eigene IP (Tailscale 100.x.y.z wenn aktiv, sonst echtes Heim-WLAN 192.168.x.x ohne virtuelle Adapter); Link kopieren liefert immer genau EINEN direkt klickbaren Link (Rechtsklick = Heim-WLAN-Link)
-- Noch leichter & sparsamer: ThreadPool-Minimum auf 8 halbiert, adaptiver Tray-Takt & automatisches Start-RAM-Trimming
