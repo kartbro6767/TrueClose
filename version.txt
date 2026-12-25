@@ -1,0 +1,5 @@
+5.9.3
+- Grosses Code- & Speed-Aufraeumen: ~600 Zeilen alten, ungenutzten Config-Tuner-Code entfernt — Spiele-Scan & Updates noch schneller und sparsamer
+- KI-Assistent verbessert: neuer "Testen"-Knopf & Key-Anzeige (👁) zum sofortigen Pruefen von Gemini / ChatGPT / Ollama + kostenloser Gemini-Web-Modus ohne Key
+- Neuer Entwickler-Diagnose-Modus (Code: TC-DEV unter Updates): zeichnet fuer Weiterentwicklung gezielt technische Werte auf (RAM/Handles, Encoder-Logs, Update-/Scan-Zeiten — 0 private Daten)
+- Inklusive aller v5.9.2 Fixes (CS0136 behoben, AMD AMF nv12 & Replay-Puffer Speichern)
