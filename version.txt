@@ -1,5 +1,0 @@
-6.2.7
-- Handy-Server wieder 100% stabil & schnell: Blockierenden Keep-Alive-Loop entfernt, sauberer Start nach Fenster-Init & automatische Anzeige/Kopieren deiner Tailscale-IP (100.x.y.z) statt nur 192.168.x.x
-- Normalaufnahme komplett repariert (OBS-Prinzip): Zeichnet bruchsicher als MKV auf (nie mehr leere/3-Sekunden-Dateien!) und packt beim Stoppen in <1 Sekunde verlustfrei in MP4 um
-- 1:1 echte Farben bei 60 FPS (AMD RX 9070 XT & NVIDIA): Fehlerhaftes vpp_amf entfernt — exakte sRGB->BT.709-Farbumwandlung ueber DXGI ddagrab direkt in den Hardware-Encoder
-- Weiterhin an Bord: Scharfer Double-Buffer-Handy-Stream (kein Schwarzwerden), sichtbarer Mauszeiger + Touchpad-Modus, Live-PC-Ton (🔊) & 🎤 Reinreden
