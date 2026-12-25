@@ -1,0 +1,6 @@
+5.4.0
+- Neuer Reiter "Spiele-Zentrale & Booster" ersetzt den alten FPS-Config-Tuner: zeigt echte Installationsgroesse, Laufwerk, Turbo-Starts & steuert 100% wirksame Windows-Booster pro Spiel (GPU-Hoechstleistung, Vollbild-Optimierungen aus, Auto-CPU-Prioritaet Hoch & 1-Klick Gaming-Turbo-Start)
+- Clips & Aufnahme (FFmpeg) komplett gefixt: direkter 1-Klick-Download ohne Winget, erkennt vorhandene Winget-Installationen sofort & automatischer Hardware-Encoder-Fallback
+- Treiber-Reiter 100% universell fuer jedes Mainboard (Gigabyte, MSI, ASUS, ASRock, OEM) + kompakte Status-Leiste fuer XMP/EXPO, Resizable BAR / SAM, Monitor-Hz & VBS
+- Layout-Bug unter Optimierung (ueberlappende Karten beim Scrollen & abgeschnittene Schalter) komplett behoben
+- Neu unter Updates: 1-Klick "Bug melden (GitHub Issues)" zum Einsammeln von Fehlerberichten anderer Nutzer
