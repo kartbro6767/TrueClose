@@ -1,0 +1,7 @@
+5.0.0
+- Echte Spiel-Logos ueber Steam LibraryCache & Store-Assets + Ueberlappung bei "Config oeffnen" komplett behoben
+- Spiele & FPS-Tuner erweitert: Assetto Corsa EVO, BeamNG (current/0.40), Delta Force, Valorant (alle Accounts), Roblox (Store + Standalone), Minecraft + "Config selbst waehlen"-Button
+- Neuer Reiter "Treiber & XMP": Mainboard/BIOS, GPU, Chipsatz, Audio, LAN mit offiziellen Download-Links + XMP/EXPO & Monitor-Hz Check
+- Neuer Reiter "Stresstest": CPU All-Core, GPU WebGL2 Shader-Burner (100% Last) & SSD/HDD Benchmark (MB/s & 4K IOPS)
+- Rote Update-Glocke im Dashboard + automatisches Update-Popup ("Jetzt aktualisieren" / "Erst spaeter")
+- Opt-In Diagnose-Aufzeichnung (100% lokal) mit 1-Klick-Export auf den Desktop
