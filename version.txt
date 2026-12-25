@@ -1,5 +1,0 @@
-4.4.0
-- Horizontaler Scrollbar-Bug im Dashboard komplett behoben (kein Hin-und-Her-Schieben mehr)
-- Modernes Dark-UI-Design mit farbigem Karten-Akzent, App-Logo in der Sidebar, echten Spiel-Icons & reparierten "&"-Zeichen
-- Spiele & FPS-Tuner stark erweitert: schreibt echte Configs fuer Roblox (<int FramerateCap> + ClientAppSettings), Unreal (Fortnite, Valorant, Delta Force inkl. Read-Only-Fix), CS2 (autoexec + vcfg), Assetto Corsa, ACC, BeamNG, Rocket League & ETS2 + "Config oeffnen"-Button
-- Gaming-Turbo aktiviert jetzt automatisch "Ultimative Leistung"
