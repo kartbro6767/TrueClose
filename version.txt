@@ -1,5 +1,0 @@
-5.9.1
-- Hotfix fuer Compiler-Fehler CS1009 in Zeile 1517 (Escape-Zeichen in der Windows-Update-Abfrage korrigiert — Update laeuft jetzt sauber durch)
-- Neuer Reiter "✦ KI-Assistent" (Gemini, ChatGPT / OpenAI, lokale Ollama-KI + kostenloser 1-Klick Web-Modus ohne API-Key) mit Live-PC-Daten & sicheren 1-Klick-Reparatur-Aktionen
-- Voller Laptop-Support: automatischer Akku-Schutz (Ausbalanciert bei Akku, Hoechstleistung am Netzteil), Hybrid-GPU-Erkennung & kompaktere Fenstergroesse
-- Alle v5.7 & v5.8 Upgrades inklusive (AV1/HEVC Hardware-Encoder, Dolby Atmos/Spatial & FLAC Audio, Auto-Game-Boost bei normalem Steam-Start, 0,5 ms Timer & Gaming-Fokus)
