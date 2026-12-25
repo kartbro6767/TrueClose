@@ -1,5 +1,0 @@
-5.6.0
-- Echter Fix fuer den Compiler-Fehler (CS1501 in BoostRunningGamesPriority) — 1-Klick-Update funktioniert jetzt fehlerfrei
-- Update-Fenster erscheint ab sofort IMMER automatisch beim PC-Start (auch im Autostart/Tray) & beim App-Start inkl. Netzwerk-Retry nach dem Booten
-- Noch geringerer CPU- & RAM-Verbrauch: kein unnoetiges powercfg beim Start, gecachtes App-Icon (0 GDI-Leaks), ruhigere Hintergrund-Timer & smarter RAM-Trim (~3-6 MB im Tray)
-- Alle v5.5-Funktionen komplett enthalten (Lite-Apps fuer Spotify/Discord, WASAPI Spiel-Audio fuer Clips, 2-Button Treiber-Links & echte Pro-Spiel CPU-Prioritaet)
