@@ -1,4 +1,0 @@
-6.0.1
-- Desktop-/Spiel-Audio & Tonqualitaet komplett gefixt: stiller WASAPI-KeepAlive (OBS-Technik), kein Stottern/Pumpen mehr, sauberer 5.1/7.1-zu-Stereo-Downmix fuer Headsets & synchroner PC+Mic-Mix (asetpts + normalize=0)
-- Normal aufnehmen & fluessige GPU-Aufnahme gefixt: Pipe wird vor dem Stoppen sauber geschlossen (keine kaputten MP4s mehr!), kein ueberfluessiger Software-Scale bei Original-Aufloesung & balancierte AMD AMF / NVIDIA NVENC Presets
-- KI-Assistent oeffnet jetzt Apps & Spiele direkt: z. B. "Oeffne Steam und starte Delta Force" oder "Oeffne Discord" (Startmenue, App-Paths & Spiele-Bibliothek)
