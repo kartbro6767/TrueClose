@@ -1,4 +1,0 @@
-6.0.3
-- Absturz beim Beenden von Aufnahme / Replay-Puffer endgueltig behoben (ObjectDisposedException in WasapiLoopbackPipe.finally gefixt + ffmpeg fest geschuetzt — TrueClose bleibt immer offen!)
-- Lila/Orange-Farbfehler & Ruckeln komplett behoben: Windows.Graphics.Capture (gfxcapture 8-Bit) + saubere BT.709/YUV420P-Farben, Standard "Auto (Optimal fuer deinen PC)" ohne 21:9-Verzerrung & fluessige AMD/NVIDIA-Presets
-- 100% Offline & Lokal-KI: neuer Modus "Lokal Offline (Ohne Internet)" + verbessertes "Ollama (Lokal)" — fuehrt "Oeffne Steam", "Starte Delta Force", RAM-Check & Gaming-Turbo komplett ohne Internet aus
