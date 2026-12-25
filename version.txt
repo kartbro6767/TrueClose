@@ -1,6 +1,0 @@
-4.2.0
-- Eingebauter 1-Klick Auto-Updater ueber GitHub (kein eigener Server noetig)
-- Ultra-Light RAM-Engine (~4-8 MB im Hintergrund)
-- Verifizierte 2-Pass-Beendigung (Spotify + SpotifyLauncher -> 0 Restprozesse)
-- Dauer-Waechter fuer ChatGPT, Claude, Widgets & Edge-Boost
-- Spiele & FPS-Tuner + Gaming-Turbo
