@@ -1,0 +1,4 @@
+6.4.3
+- Echtes Ultra-Aufnahme-Upgrade (kompromisslose Grafik): AV1-AMF nutzt auf Ultra jetzt -quality quality mit knackscharfem CQP 28/32 (statt 88/96), HEVC/H.264 AMF CQP 14-16 ohne Bitraten-Deckel, NVIDIA NVENC Preset p7 HQ Multipass (CQP 15) und Lanczos Full-Chroma-Filter + volle native Aufloesung
+- Auto-Encoder waehlt immer die neueste GPU-Technologie deines Herstellers: AMD (av1_amf -> hevc_amf -> h264_amf), NVIDIA (av1_nvenc -> hevc_nvenc -> h264_nvenc) & Intel Arc (av1_qsv -> hevc_qsv -> h264_qsv)
+- H.264-AMF Zero-Copy Error 18 behoben: H.264 nutzt auf AMD direkt den stabilen WGC-Studio-Pfad, waehrend AV1 & HEVC per AMD GPU Zero-Copy laufen
