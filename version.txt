@@ -1,0 +1,5 @@
+6.3.3
+- NEU — Maximaler Energiesparmodus (🍃 Eco-Max, 1-Klick AN/AUS): Erstellt das eigene Profil "TrueClose Eco-Max" (CPU-Boost AUS, Max-Takt 55%, passive Kuehlung, PCIe-ASPM Max, USB/WLAN-Sparen, Windows Effizienz-Overlay), setzt Hintergrund-Apps in den Windows-11-Effizienzmodus (EcoQoS), stoppt 0,5-ms-Timer, leert Hintergrund-Bloat & taktet TrueClose selbst herunter — auf Dashboard, System-Tuner, Tray, KI & Handy
+- 100% umkehrbar & Gaming-sicher: Zweiter Klick (oder Klick auf Gaming-Turbo / Spielstart) stellt sofort das exakte vorherige Energieprofil & alle Prozess-Prioritaeten wieder her
+- Anti-Respawn-Schutz & Systemschutz (inkl. v6.3.2): Pausiert staendig neustartende Dienste (z. B. Windows Widgets) nach 3x automatisch fuer 20 Min., schuetzt die gesamte Gemini-Familie sowie TabTip, DefenderSessionHelper & CPUMetricsServer
+- Exakte TC-BENCH-Leistungsbilanz: Trennt echten Prozess-RAM sauber von WorkingSet-RAM-Trim, korrigiert den Zaehlbug bei RAM-Boost & nutzt echte Stoppuhr-Intervalle
