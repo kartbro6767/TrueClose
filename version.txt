@@ -1,4 +1,0 @@
-6.3.9
-- Installations-Fix (TrueClose.ico & Installer repariert): TrueClose.ico ist jetzt ein 100% standardkonformes unkomprimiertes Windows-BMP/DIB-Icon fuer .NET csc.exe (behob den Kompilier-Abbruch der v6.3.8-Vollversion) + automatischer Fallback ohne Icon im Updater & Installer
-- Verbesserter 1-Klick-Installer (TrueClose_Installieren.bat): Zeigt klare Status- & Fehlermeldungen (inkl. sofortiger Pruefung auf Windows Defender) statt das Fenster wortlos zu schliessen
-- Alle v6.3.8-Funktionen komplett drin: Direktes Browser-Mikrofon ohne Datei-Dialog, dauerhaft gespeicherter HTTPS-Link, Defender-Bereinigung, Eco-Max, OBS-WGC-Aufnahme, Autostart-Manager v2 & Remote-Doppelklick
