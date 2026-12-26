@@ -1,4 +1,0 @@
-6.4.6
-- Delta Force & Steam 'Wird noch ausgefuehrt'-Fix (Vollautomatisch): Sobald du Delta Force (oder ein anderes Spiel) beendest, raeumt TrueClose nach kurzem Puffer automatisch haengenbleibende Reste (df_launcher, tbs_browser, service, UnrealCEFSubProcess & eingefrorene Zombie-Prozesse ohne Fenster) auf — Steam gibt 'Spielen' sofort wieder frei
-- Neuer 1-Klick-Button 'Spiel beenden' im Spiele-Tab: Beendet jedes haengende Spiel inkl. aller Restprozesse im Spielordner sofort sauber, ohne Steam oder Anti-Cheat-Dienste zu stoeren
-- 100 % Alt-Tab- & Start-sicher: Greift niemals waehrend Ladebildschirmen, minimierten Fenstern oder im Launcher vor dem Spielstart ein
