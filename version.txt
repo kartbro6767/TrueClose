@@ -1,0 +1,5 @@
+6.4.1
+- Aufnahme-Engine auf OBS-Niveau & Rot-Crash behoben: AV1/HEVC/H.264 AMF nutzen jetzt echtes QVBR (statt 170+ Mbit/s CQP) + AMD D3D11 GPU Zero-Copy — butterweich, gestochen scharf und 100 % crashfrei im Windows Media Player
+- Aufnahme-UI, Live-Timer & Audio-Mixer: Status aktualisiert sofort bei Start & Stopp, Live-Aufnahmedauer (00:00:00) ohne Extra-Last, automatische Erkennung aktiver WASAPI-Audiospuren & Lautstaerkeregler fuer PC/Spiel + Mikrofon (0-200 %)
+- Treiber-Check fuer Windows 10 & Windows 11 repariert: Unterscheidet Win 10 vs. Win 11 sauber, ignoriert Microsoft-Standarddaten (2006) und waehlt bei Audio/LAN immer den neuesten Herstellertreiber statt alter Stub-Geraete
+- Diagnose- & App-Cleaner-Fixes: TRIGGERcmd, LGHUB, VRS & AMD-Audio standardmaessig geschuetzt, GameBoost ignoriert Media-Player & Launcher-Helper, Anti-Respawn stoppt Endlos-Loops fuer die Sitzung und Windows-Dienste/Admin-Prozesse erscheinen klar als DIENST/ADMIN statt rot-unkillbar
