@@ -1,0 +1,5 @@
+6.3.5
+- Remote-Maus & Doppelklick repariert (Discord & Desktop-Icons oeffnen sofort): Automatische Doppelklick-/Doppeltipp-Erkennung (<380 ms) in Touchpad- UND Direkt-Modus + echte PC-Maus (Links-, Rechts- & Doppelklick direkt an der geklickten Stelle ohne Browser-Kontextmenue)
+- Autostart-Manager v2 + 1-Klick "🧹 Sinnloses AUS": Scannt jetzt alle Windows-Autostarts (HKCU, HKLM System, Startup-Ordner & Windows Task-Manager StartupApproved), markiert [Wichtig] vs. [Unnoetig], schaltet mit 1 Klick alle sinnlosen Autostarts ab (schuetzt TrueClose, Tailscale & Treiber) & gibt klares Feedback + Doppelklick-Umschalten
+- Diagnose erweitert: Listet alle Autostart-Eintraege direkt in der Diagnose-Datei auf
+- Staerkere Windows-Widgets-Sperre unter System-Tuner (stoppt auch Hintergrund-Feeds)
