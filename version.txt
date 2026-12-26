@@ -1,0 +1,6 @@
+6.3.1
+- Ultra-fluessiger Full-HD/1440p Handy-Live-Stream (0% Last wenn aus, kein Schwarzwerden): Neuer Push-MJPEG-Stream direkt ins Double-Buffer-Canvas mit Zero-GC-Bitmap-Reuse, bis zu 30 FPS in Full HD (1920p) & 💎 1440p + Live-FPS-Anzeige
+- Handy-Webseite Fix: Eingabefeld leert sich sofort nach dem Senden + Enter-Taste sendet direkt
+- Klar getrennte Handy-Links in der App: Eindeutige Beschriftung & eigene Kopier-Knoepfe fuer 🌐 Ueberall-Link (Tailscale) und 🏠 WLAN-Link (Heimnetz)
+- Automatischer Hintergrund-Cleaner mit Intervall-Wahl (Standard: Alle 5 Sek., waehlbar Aus / 3 / 5 / 10 / 30 Sek.): Schliesst unnoetige Hintergrund-Prozesse automatisch ohne manuelles Klicken, inkl. 6s-Startschutz & Cooldown fuer Admin-Dienste
+- Neue Leistungs- & Ersparnis-Bilanz in der Diagnose-Datei (TC-BENCH): Misst live befreiten RAM (Gesamt & Ø MB/Stunde), Prozesse/Stunde, Top-Apps & Desktop- vs. Gaming-Werte (CPU, freier RAM, GPU-Temp, 0,5-ms-Timer)
