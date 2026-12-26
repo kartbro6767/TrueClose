@@ -1,0 +1,5 @@
+6.4.2
+- Alt-Tab- & Spiel-Abstuerze komplett behoben: Schuetzt Steam-Overlay (gameoverlayui64), Spiel-Hilfsprozesse (z. B. Delta Force service/tbs_browser), den kompletten Spielordner sowie alle offenen/minimierten Tabs und pausiert den Hintergrund-Cleaner waehrend laufender Spiele
+- Voller AMD-, NVIDIA- & Intel-GPU-Schutz: Alle Treiber-, Overlay-, Adrenalin-, NVIDIA-App-, Broadcast- und Arc-Tools (inkl. GPU-Ordnern) werden niemals geschlossen oder per RAM-Trim gestoert
+- Aufnahme-Button aktualisiert sofort ohne Maus-Hover: ModernButton zeichnet Text- und Farbwechsel (Normal aufnehmen <-> Aufnahme beenden) jetzt sofort neu
+- AV1-AMF Zero-Copy startet direkt beim 1. Versuch ohne Error 10 (~5 % CPU bei 1440p60) und RAM-Trim fasst keine System-/GPU-/Spielprozesse mehr an
