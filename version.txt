@@ -1,5 +1,0 @@
-6.3.4
-- Hotfix fuer Update-Compile-Fehler CS0117 (Schriftart-Referenz in der Energieprofil-Leiste behoben) — Update von v6.3.1 auf Eco-Max laeuft sauber durch
-- NEU — Maximaler Energiesparmodus (🍃 Eco-Max, 1-Klick AN/AUS): Eigenes Profil "TrueClose Eco-Max" (CPU-Boost AUS, Max-Takt 55%, passive Kuehlung, PCIe-ASPM Max, USB/WLAN-Sparen, Windows Effizienz-Overlay), Windows-11-Effizienzmodus (EcoQoS), Hintergrund leeren & Spar-Takt — auf Dashboard, System-Tuner, Tray, KI & Handy
-- 100% umkehrbar & Gaming-sicher: Zweiter Klick (oder Gaming-Turbo / Spielstart) stellt sofort das exakte vorherige Energieprofil & alle Prozess-Prioritaeten wieder her
-- Anti-Respawn-Schutz, Gemini-Familie, Systemschutz & exakte TC-BENCH-Leistungsbilanz (inkl. aller v6.3.2-Fixes)
