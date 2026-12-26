@@ -1,0 +1,4 @@
+6.3.6
+- NEU — "Hey Google, oeffne TrueClose" + Sofort-Mikrofon (Echte installierbare Android-App / PWA, 0 MacroDroid, 0 Abo): TrueClose liefert jetzt /manifest.json, /sw.js & PNG-Icons aus — ueber 🔒 HTTPS in Chrome installieren, danach oeffnet "Hey Google, oeffne TrueClose" die App, startet automatisch das Mikrofon, erkennt Sprechpausen (~1,7 s) und fuehrt jeden freien Sprachbefehl auf deinem PC aus
+- NEU — Volle PC-Power- & Medien-Steuerung per Sprache/KI: PC herunterfahren (15s Schutz-Timer + "Abbrechen"), Neustart, Standby, PC sperren sowie Lauter, Leiser, Stumm, Play/Pause, Weiter & Zurueck
+- Auto-Mikrofon-Schalter direkt auf der Handy-Seite (🎙 Auto AN/AUS) inkl. automatischem Mikro-Retry nach Google Assistant
