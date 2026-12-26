@@ -1,4 +1,0 @@
-6.4.0
-- Live Tailscale-Erkennung repariert: Erkennt deine Tailscale-IP (z. B. 100.72.203.126) jetzt sofort automatisch beim Tab-Wechsel, Netzwerkwechsel & Klick — auch wenn Tailscale erst nach TrueClose verbunden wird
-- Klar getrennte Handy-Links ohne Fragezeichen: "🌐 Tailscale-Link" (fuer unterwegs/ueberall mit Tailscale & HTTPS-Mikrofon) und "🏠 WLAN-Link" (fuer jeden zu Hause im eigenen WLAN)
-- Direktes Mikrofon (🎤 Reinreden) ueber 🔒 HTTPS: Einmal auf 🔒 HTTPS klicken speichert deinen festen https://-Link dauerhaft, damit 🎤 Reinreden am Handy & PC sofort wie eine Sprachnachricht aufnimmt
