@@ -1,0 +1,6 @@
+6.3.0
+- Fester Handy-Port 57890 (kein Port-Wechsel 57892->57890 mehr): ReuseAddress + 3,6s Rebind-Retry beim Neustart/Update halten deinen Link dauerhaft auf Port 57890
+- 100% zuverlaessiger Windows-Autostart: Prueft & repariert den Autostart-Pfad bei jedem Start automatisch und hebt Windows-StartupApproved-Blockaden auf (inkl. Autostart-Status in der Diagnose)
+- Lite-Apps Update: YouTube Music Lite ersetzt durch Apple Music Lite (neues Musiknoten-Icon, 0%-GPU-Option & Spar-Profil)
+- Aufnahme noch sparsamer & optionaler 120-FPS-Modus (1:1 Farben unveraendert): Schnellere SIMD-Farbwandlung, smarter Filter-Thread-Limit, FLAC Level 1 (~35% weniger Audio-CPU) & neue 120 FPS (Ultra)-Option
+- Live Monitor-Wechsel-Fix (Win+P): Aktualisiert Monitor-Aufloesung (3440x1440 / 2560x1440) sofort live in Diagnose, Spiele-Zentrale & Clips-Menue
