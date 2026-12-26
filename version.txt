@@ -1,0 +1,4 @@
+6.4.5
+- TC-DEV Tiefen-Diagnose massiv erweitert (100 % lokal, nur mit Dev-Code TC-DEV, 0 % Extra-Last im Alltag): Liest beim Export jetzt Windows-App-Abstuerze (Event ID 1000/1002 inkl. Fehler-DLL & Exception-Code), GPU-Treiber-Resets (TDR 4101), WHEA-Hardware-Fehler und Defender-Ereignisse der letzten 72 Std. aus
+- Vollstaendige Aufnahme-, Audio- & Treiber-Forensik (TC-DEV): Speichert den exakten letzten FFmpeg-Befehl, die letzten 15 FFmpeg-Meldungen, letzte 6 Clips inkl. Dateigroesse & Ø-Bitrate, alle aktiven WASAPI/DirectShow-Audio-Geraete, alle Grafik-/Audio-/LAN-Treiber, PowerPlan, HAGS/MPO/VBS/GameDVR-Flags und freien SSD-Speicher
+- Top-25-App-Klassifizierung (inkl. Exe-Pfade), kompletter Engine- & Remote-Status sowie asynchroner Diagnose-Export ohne UI-Haenger
