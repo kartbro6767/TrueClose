@@ -1,4 +1,0 @@
-6.4.9
-- KRITISCHER FIX: Spiele werden NIEMALS mehr automatisch geschlossen (Dead by Daylight / UE / EAC Fix): Wenn ein Spiel-Bootstrapper (z. B. DeadByDaylight.exe) nach dem Start der echten Spiel-EXE (DeadByDaylight-Win64-Shipping.exe) beendet wird, bricht GameExitClean sofort ab — automatischer Exit-Cleanup fasst niemals laufende Spiele oder offene Fenster an
-- Strikt sicherer Auto-Exit-Cleaner: Raeumt nach echtem Spielende ausschliesslich bekannte haengende Sub-Launcher-Reste (df_launcher, tbs_browser, UnrealCEFSubProcess, CrashReportClient, Delta-Force service) auf und prueft live, dass 0 Spielprozesse oder Fenster im Ordner mehr laufen
-- Live-Fenster-Schutzschild direkt vor jedem automatischen Kill + RobloxCrashHandler bei offenem Roblox-Tray geschuetzt
