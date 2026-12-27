@@ -1,0 +1,4 @@
+6.5.4
+- Stabilitaets- & Anti-Cheat-Feinschliff: Entfernt den absturzgefaehrdeten atiadlxx.dll-Fallback aus der GPU-Temperaturmessung (rein natives Windows D3DKMT + WMI); BoostedPids trennt jetzt sauber echte Boosts von uebersprungenen Anti-Cheat-PIDs, leert sich nach Spielende und laesst Singleplayer-Spiele trotz laufender Anti-Cheat-Dienste wieder boosten
+- Fokus-Modus, Steam-Scanner & RAM-Trim: Setzt _focusCheckedPids nach Spielende immer sauber zurueck, filtert unvollstaendig heruntergeladene Steam-Spiele ohne EXE sauber aus und trimmt den eigenen Speicher nach Spielende im Tray sofort sanft herunter
+- Sofortige Log-Rotation: Begrenzt dev_telemetry.log & diagnostics_log.txt bereits ab dem ersten Eintrag einer Sitzung strikt auf max. 1.000 Zeilen
