@@ -1,4 +1,0 @@
-6.5.3
-- Blitzstart & Zero-Flash-Autostart: Kein Aufblitzen beim minimierten Start mehr, kein blockierender Netzwerk-/Laufwerks-/Registry-Scan beim Start (alles asynchron), 0 blockierte ThreadPool-Wartethreads und sofort gecachter FFmpeg-Pfad
-- 100 % Handle-, Thread- & Anti-Cheat-Clean (alle 17.400+ Zeilen geprueft): Alle 55 Process.Start-Aufrufe geben OS-Handles sauber frei, Eco-Max & Spiele-Status nutzen minimale Win32-APIs statt PROCESS_ALL_ACCESS, Logo-Bitmap & _gameSizeCache sind thread-sicher, FFmpeg-Encoder-Check ohne Pipe-Deadlock und alle Timer/Form-Ressourcen werden sauber entsorgt
-- Maximale UI-Fluessigkeit: 180-ms-Such-Debounce ohne verschluckte Buchstaben, asynchroner Autostart-/Laufwerks-Tab, kein unnoetiges Neuzeichnen aller 12 Seiten beim Fenster-Resize, Zero-Size-Paint-Schutz, kein Application.DoEvents() mehr & fehlerresistenter Temp-Cleaner
