@@ -1,4 +1,0 @@
-6.6.1
-- Natives Windows-D3DKMT auch bei >16 Adaptern (spart ~10 Threads & ~250 Handles): Hebt das starre 16-Adapter-Limit in ReadD3dkmtGpuTempC() auf 256 an, sodass Windows 11 26H2 die GPU-Temperatur direkt nativ liefert, ohne atiadlxx.dll ueberhaupt laden zu muessen
-- Lazy-Loading fuer alle 11 Neben-Tabs (drastisch weniger USER-/GDI-Objekte & Peak-RAM): Beim Start wird nur noch das Dashboard gebaut — alle weiteren Tabs entstehen erst beim ersten Klick (100 % null-sicher inkl. Log-Puffer & sofortigem Render von Updates/Treiber-Audit)
-- UI-Thread komplett frei von TickMonitor-Spikes: Verlegt Prozess-Snapshots, Fenster-Tracking & Hintergrund-Sweeps in einen thread-sicheren, reentrant-geschuetzten Hintergrund-Worker (0 ms UI-Blockade)
