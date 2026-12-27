@@ -1,0 +1,4 @@
+6.4.8
+- Nativ 64-Bit (/platform:x64) & Pfad-Praefix-Schutz: TrueClose laeuft jetzt nativ in 64-Bit (kein WOW64-Overhead, echte 64-Bit-Registry) und schuetzt tief verschachtelte Subprozesse offener Apps (z. B. DiscordSystemHelper bei offenem Discord)
+- Mainboard-/Luefter-Schutz & leiserer Anti-Respawn: Schuetzt Gigabyte GCC/ApCent/EasyTune & ASUS/MSI-Board-Tools vor Abstuerzen, pausiert selbst-neustartende Windows-11-Dienste (Widgets/StartFeed/Updater) nach 2x fuer die gesamte Sitzung und findet jetzt auch tiefe Spiele-EXEs (z. B. Dead by Daylight)
+- SSD-Speicherwarnung & perfekte TC-DEV Forensik: Warnt im Dashboard bei fast vollen SSDs (< 10 % frei), behebt leere Crash-Zeilen per Event-Properties, filtert WHEA-/TDR-Fehler praezise ohne Boot-Rauschen und liefert sauberes UTF-8 inkl. Cache-Groessen
