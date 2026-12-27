@@ -1,0 +1,4 @@
+6.6.0
+- Ultra-Low-Power Normal-Modus (minimalste CPU-/Wakeup-Last): Minimiert im Tray schaltet TrueClose jetzt auf 2,5s/5s-Monitor-, 6s/10s-Snapshot-, 20s-Suspended- & 20s/30s-Stats-Takt herunter, pollt im Tray 0x die GPU, cached Netzwerk-IPs 30s (sofort aktualisiert bei Netzwechsel) und spart String-Allokationen bei EnumWindows
+- Vollstaendiger Bug-Audit: Apple TV, Netflix, OBS, Gemini, VS Code & Medien-Apps im Vollbild loesen keinen falschen Gaming-Modus mehr aus; behebt WinForms-HWND-/Bitmap-Leaks in _pnlAiActions, entsorgt das Tray-Menue sauber und verlagert Diagnose- & GitHub-Bug-Export komplett in den Hintergrund (0 ms UI-Freeze)
+- TC-DEV Ultra-Telemetrie (0 % Last wenn aus — maximale Tiefe bei Dev-Code TC-DEV): Misst TrueClose-Eigen-CPU%, GDI-/USER-Objekte, GC-Gen0/1/2, TickMonitor Avg/Max-ms, Cache-Hitrate, verfolgte Fenster, rohe D3DKMT-/ADL2-Sensorcodes, Pagefile, Task-Scheduler-Autostarts, Top-15-OS-Prozesse & eine 30-Punkte-Verlaufs-Timeline
