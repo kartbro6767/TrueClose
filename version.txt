@@ -1,0 +1,4 @@
+6.6.4
+- ALT-TAB & BLACKSCREEN-SCHUTZ (0 % GPU-/DWM-Eingriffe im Spiel): Pausiert D3DKMT-GPU-Treiber-Abfragen komplett solange ein Spiel laeuft, haelt den 0,5-ms-Timer ueber Alt-Tab-Wechsel stabil, nimmt steamwebhelper/EcoQoS aus der Fokus-Drosselung raus und schuetzt empfindliche DX12-Spiele wie Assetto Corsa EVO vor Priority-Hangs
+- NEU im Tab Optimieren — 1-Klick MPO (Alt-Tab Blackscreen-Fix): Schaltet Windows Multi-Plane Overlay (OverlayTestMode=5) sicher per Admin-Bestaetigung ab — loest schwarze Desktops, DWM-Resets & Discord-/Spiel-Abstuerze beim Alt-Tabben auf AMD/NVIDIA + Windows 11
+- Inkl. aller v6.6.3-Optimierungen: Echter Vollbild-/Minimiert-Sparmodus (IsUiActivelyDisplayed), 0 doppelte UI-Prozess-Snapshots und Zero-Alloc-Hot-Paths
