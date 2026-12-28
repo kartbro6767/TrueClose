@@ -1,4 +1,0 @@
-6.6.2
-- KRITISCHER WIN32-FIX — Auto-Spiel-Prioritaet, Gaming-Fokus & Eco-Max repariert: SetProcessPrioritySafe nutzt jetzt korrekt PROCESS_SET_INFORMATION (0x0200) statt nur 0x2000 (weiterhin minimal & Anti-Cheat-sicher, kein PROCESS_ALL_ACCESS) — damit greifen AboveNormal-Boost, Browser-Fokus-Drosselung & Eco-Max wieder zu 100 %
-- Halbe Heap-Allokationen & niedrigere TickMax-Spikes: Ueberspringt den redundanten, schweren .Threads-Suspended-Scan solange der Auto-Hintergrund-Cleaner aktiv ist, prueft sonst nur UWP-/Store-Kandidaten, nutzt wiederverwendete Puffer in TickMonitorCore und ersetzt Process.GetProcessById in KillSinglePid durch natives WaitForSingleObject(0)
-- 100 % Thread-Safety & Feinschliff: Thread-sichere Whitelist-/HighPriorityGames-Helfer, zentrale ApplyAdaptiveTimerIntervals()-Steuerung (kein Eco-Timer-Overwrite mehr), doppelter Treiber-Audit-Guard, sofortiger Registry-Board/BIOS-Block im Diagnose-Export & sauberer Shutdown-Sync
