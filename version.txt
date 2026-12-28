@@ -1,0 +1,4 @@
+6.6.5
+- BUGFIX — Minimierte Store-/Taskleisten-Apps (z. B. Spotify) werden nie wieder teil-gekillt: IsTaskbarWindowStrict erkennt jetzt auch minimierte DWM-cloaked Fenster korrekt, und StartVerifiedKillAsync bricht jeden automatischen Kill komplett ab, sobald irgendein Prozess der gleichen App-Familie noch ein offenes Fenster hat
+- BUGFIX — Kein aggressiver RAM-Trim auf offenen Apps (Discord, Spotify, Steam, Browser) & kein Trim im Spiel: BoostWorkingSetRam ueberspringt ab sofort alle offenen Fenster, Spiele & Launcher; CleanBackgroundApps trimmt nur noch, wenn der RAM wirklich >= 75 % voll ist
+- BUGFIX — PathCache- & Tick-Spikes aus v6.6.3/v6.6.4 behoben + 100 % lock-freier UI-Thread: hudBg-Scan laeuft nur noch bei sichtbarem Fenster (PathCache wieder <100 statt 270), FocusThrottledCount liest lock-frei (volatile), MPO-Schalter blockiert das Fenster waehrend UAC nicht mehr & Dev-Ringpuffer haelt exakt 1000 Zeilen
