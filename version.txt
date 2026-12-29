@@ -1,0 +1,4 @@
+6.6.6
+- BUGFIX — Alt-Tab-Spielerkennung & Google Play Games (crosvm/Service): Einmal im Vollbild erkannte Spiele & Emulatoren bleiben auch beim Alt-Tabben/Minimieren aktiv (kein 9x Doppel-GameBoost auf derselben PID, kein Killen von crosvm/Service.exe mehr!), und _boostedGamePids wird nie wieder vorzeitig geleert
+- BUGFIX — Kein App-Start-Kill mehr (Discord/Spotify/Gemini/Brave): Start-Schonfrist im Auto-Hintergrund-Cleaner von 6 s auf 20 s angehoben — langsam startende Electron-/Chromium-Apps werden nicht mehr mitten im Splash-Screen beendet
+- MAX-PERFORMANCE & STABILITAET: ThreadStatic-StringBuilder in NativeMethods (0 Heap-Allokationen pro Pfad/Titel), Session-0-Skip vor PathCache-Lookup in CollectOpenContext, wiederverwendete Scan-Puffer, Smart-Trim im Dev-Log (0 unnoetige Voll-Rewrites), 12s/25s WebClient-Timeouts im AutoUpdater, GPU-Stress-Race-Fix & Try/Catch-Guards fuer ThreadPool-Worker
