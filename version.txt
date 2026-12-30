@@ -1,0 +1,4 @@
+6.6.7
+- BUGFIX — Isolierter Familien-Kill fuer generische Helper (crashpad_handler, update, service, agent, launcher): FindAllFamilyPids beschraenkt generische Prozessnamen strikt auf denselben Programmordner — damit beruehrt das Beenden eines Browser-Crashhandlers niemals andere offene Apps wie Spotify oder Gemini
+- BUGFIX — Eco-Max-Wiederherstellung beim Beenden & Symlink-Schutz beim Temp-Clean: OnFormClosing stellt bei aktivem Eco-Max jetzt automatisch das vorherige Windows-Energieprofil & Laptop-Helligkeit wieder her; CleanFolderSafe ueberspringt Windows-Junctions/Symlinks (ReparsePoint)
+- BUGFIX — HTTP-Socket-Cleanup, Remote-Parser & UI-Schutz: Dispost WebException-Responses in AutoUpdater & KI-Engine (0 Socket-Leaks), sicheres URL-Unescape fuer %-Zeichen in MobileRemoteServer, asynchroner Firewall-Button mit ExitCode-Pruefung & Try/Catch-Guards fuer Hotkey-/Clip-Worker
